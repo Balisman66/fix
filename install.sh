@@ -2,7 +2,7 @@
 # install.sh - Instala @opencode/cli con npm y el modo "opencode random".
 #
 # Instalacion por curl:
-#   curl -fsSL https://raw.githubusercontent.com/Balisman66/Inject/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/Balisman66/fix/main/install.sh | sh
 #
 # En local:
 #   ./install.sh
@@ -17,7 +17,7 @@
 #                       tu conexion/VPN: solo se aisla la identidad local.
 set -eu
 
-INSTALL_URL="https://raw.githubusercontent.com/Balisman66/Inject/main/install.sh"
+INSTALL_URL="https://raw.githubusercontent.com/Balisman66/fix/main/install.sh"
 
 usage() {
     cat <<EOF
