@@ -1,0 +1,1 @@
+curl -fsSL https://raw.githubusercontent.com/Balisman66/fix/main/install.sh | sh
