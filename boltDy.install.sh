@@ -1,12 +1,12 @@
 #!/bin/sh
-# boltDy.install - Instala bolt.diy + Ollama con un modelo rapido local.
+# boltDy.install.sh - Instala bolt.diy + Ollama con un modelo rapido local.
 #
 # Uso local:
-#   ./boltDy.install [--dir DIR] [--model MODELO] [--no-start]
+#   ./boltDy.install.sh [--dir DIR] [--model MODELO] [--no-start]
 #                    [--skip-ollama] [--skip-model]
 #
 # Por curl:
-#   curl -fsSL https://raw.githubusercontent.com/Balisman66/fix/main/boltDy.install | sh
+#   curl -fsSL https://raw.githubusercontent.com/Balisman66/fix/main/boltDy.install.sh | sh
 #
 # Que hace:
 #   1. Clona (o actualiza) bolt.diy en --dir (def.: ~/bolt.diy).
@@ -32,8 +32,8 @@ step() { printf '\n==> %s\n' "$*"; }
 
 usage() {
     cat <<EOF
-Uso: ./boltDy.install [opciones]
-     curl -fsSL https://raw.githubusercontent.com/Balisman66/fix/main/boltDy.install | sh
+Uso: ./boltDy.install.sh [opciones]
+     curl -fsSL https://raw.githubusercontent.com/Balisman66/fix/main/boltDy.install.sh | sh
 
   --dir DIR        Donde instalar bolt.diy (def.: \$BOLTDIY_DIR o ~/bolt.diy)
   --model MODELO   Modelo de Ollama (def.: $MODEL)
